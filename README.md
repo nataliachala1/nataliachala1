@@ -1,16 +1,79 @@
-## Hi there 👋
+# 👩‍💻 Natalia Chala
 
-<!--
-**nataliachala1/nataliachala1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Development Student | ☕ Java & Spring Boot  
+🚀 Future Backend / Full Stack Developer  
+📍 Colombia  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👋 About Me
+
+I am a Software Analysis and Development student passionate about technology and continuous learning.  
+
+I enjoy both **backend and frontend development**, and I am currently strengthening my skills to become a professional developer in a technology company.
+
+Although I am still growing in experience, I have worked on academic projects applying object-oriented programming, layered architecture, and good development practices.
+
+---
+
+## 🛠 Tech Stack
+
+### 💻 Backend
+- Java
+- Spring Boot
+- PHP
+- SQL Databases
+
+### 🌐 Frontend
+- HTML
+- CSS
+- JavaScript
+
+### ⚙ Tools
+- Git & GitHub
+- Docker
+- VS Code
+- IntelliJ IDEA
+
+---
+
+## 🚀 Currently
+
+- Developing academic software projects
+- Improving backend architecture skills
+- Learning more about best development practices
+- Practicing English daily 🔥 (290-day Duolingo streak)
+
+---
+
+## 🎯 Professional Goal
+
+My goal is to join a technology company where I can:
+- Gain real-world experience  
+- Work in collaborative teams  
+- Contribute with responsibility and commitment  
+- Grow into a strong and reliable developer  
+
+---
+
+## 🤝 Soft Skills
+
+- Teamwork
+- Discipline
+- Continuous learning mindset
+- Responsibility
+- Adaptability
+
+---
+
+## 🌱 Personal Interests
+
+📚 Reading  
+🎵 Music  
+⚽ Football  
+🎬 Movies  
+💃 Dancing  
+
+---
+
+⭐ “Small progress every day leads to big results.”
