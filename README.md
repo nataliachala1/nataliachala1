@@ -1,6 +1,7 @@
 # 👩‍💻 Natalia Chala
 
 🎓 Software Development Student | ☕ Java & Spring Boot  
+🖥️ Technician in Systems
 🚀 Future Backend / Full Stack Developer  
 📍 Colombia  
 
