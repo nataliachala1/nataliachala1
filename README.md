@@ -5,6 +5,11 @@ GITHUB_USER: nataliachala1
 EMAIL: nataliachala479@gmail.com
 CODE_ORGANIZATION: code-sena
 
+<h1 align="center">Natalia Chala Chala</h1>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=juanperezdev&label=Profile%20views&style=flat-square&color=brightgreen" alt="Profile views">
+</p> 
 
 #👩‍💻 Natalia Chala
 
