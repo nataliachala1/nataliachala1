@@ -1,9 +1,10 @@
-
+<!--
 CONFIG
 FULL_NAME: Natalia Chala Chala
 GITHUB_USER: nataliachala1
 EMAIL: nataliachala479@gmail.com
 CODE_ORGANIZATION: code-sena
+-->
 
 <h1 align="center">Natalia Chala Chala</h1>
 
