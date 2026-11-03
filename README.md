@@ -57,7 +57,7 @@ Although I am still growing in experience, I have worked on academic projects ap
 - Developing academic software projects
 - Improving backend architecture skills
 - Learning more about best development practices
-- Practicing English daily 🔥 (290-day Duolingo streak)
+- Practicing English daily 🔥 (474-day Duolingo streak)
 
 ---
 
